@@ -1,4 +1,4 @@
-This repository is intended to be deployed as a single page app through a provider like CloudFlare Pages or GitHub Pages. Here's the information required to deploy:
+This repository is intended to be deployed as a single page app through a provider like CloudFlare Pages. Here's the information required to deploy:
 
 | Setting | Value |
 | - | - |
