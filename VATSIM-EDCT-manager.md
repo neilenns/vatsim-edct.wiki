@@ -3,4 +3,4 @@ This project provides a way to set and view EDCT information for flights during 
 More information:
 
 * About the code and technologies
-* Deploying
+* [[Deploying this site]]
