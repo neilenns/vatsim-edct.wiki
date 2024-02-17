@@ -10,6 +10,7 @@ The following environment variables must be set:
 * **VITE_AUTH0_CLIENT_ID**: The `Client ID` value from the Auth0 application
 * **VITE_AUTH0_CLIENT_SECRET**: The `Client Secret` value from the Auth0 application
 * **VITE_AUTH0_DOMAIN**: The `Domain` value from the Auth0 application
+* **VITE_SERVER_URL**: The URL to the backend service (deployed from [vatsim-plan-verifier](https://github.com/neilenns/vatsim-plan-verifier)) that provides the VATSIM data
 
 The following environment variables can be used to configure the behaviour of the deployed application:
 
