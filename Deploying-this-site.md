@@ -14,7 +14,3 @@ The following environment variables must be set:
 The following environment variables can be used to configure the behaviour of the deployed application:
 
 * **VITE_AUTO_CLEAR_UPDATE_INTERVAL_MINUTES**: Time, in minutes, it takes for received flight plans to automatically clear their new or updated visual state
-
-## Deploying via Docker
-
-This repo can also be deployed via Docker using the published Docker image.
