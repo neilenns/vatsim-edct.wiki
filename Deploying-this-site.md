@@ -1,8 +1,10 @@
 This repository is intended to be deployed as a single page app through a provider like CloudFlare Pages or GitHub Pages. Here's the information required to deploy:
 
-* **Build command**: `npm run build`
-* **Build output directory**: `/dist`
-* **Root directory**: `/`
+| Setting | Value |
+| - | - |
+| Build command | `npm run build` |
+| Build output directory | `/dist` |
+| Root directory | `/` |
 
 The following environment variables must be set:
 
